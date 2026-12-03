@@ -23,6 +23,28 @@ window.COLLECTION = [
   { image: "assets/art/taipei-manhole.jpg", ratio: 1.5, crop: 1.35, focus: "50% 55%", height: 0.21, stack: true, shift: 0.035,
     place: "Taipei, 2026", month: "Oct", tags: ["xrickie", "ricohgriii"] },
 
+  { image: "assets/art/seoul-desk.jpg", ratio: 1.5, crop: 1.4, focus: "50% 55%", height: 0.28, nudge: 0.07, space: 0.11,
+    place: "Seoul, 2026", month: "Oct", tags: ["xrickie", "ricohgriii"] },
+
+  { image: "assets/art/seoul-sign.jpg", ratio: 1.5, crop: 1.4, focus: "60% 45%", height: 0.27, nudge: -0.06, space: 0.11,
+    place: "Seoul, 2026", month: "Oct", tags: ["xrickie", "ricohgriii"] },
+
+  { image: "assets/art/seoul-dogs.jpg", ratio: 0.6667, crop: 0.75, focus: "55% 70%", height: 0.44, nudge: 0.06, space: 0.11,
+    place: "Seoul, 2026", month: "Oct", tags: ["xrickie", "ricohgriii"] },
+
+  { image: "assets/art/seoul-feet.jpg", ratio: 1.5, crop: 1.4, focus: "55% 50%", height: 0.26, nudge: -0.05, space: 0.11,
+    place: "Seoul, 2026", month: "Oct", tags: ["xrickie", "ricohgriii"] },
+
+  { image: "assets/art/seoul-trees.jpg", ratio: 0.6667, crop: 0.75, focus: "50% 50%", height: 0.44, nudge: 0.05, space: 0.11,
+    more: [{ image: "assets/art/seoul-sunlit.jpg", ratio: 0.6667 }],
+    place: "Seoul, 2026", month: "Oct", tags: ["xrickie", "ricohgriii"] },
+
+  { image: "assets/art/seoul-postcards.jpg", ratio: 0.6667, crop: 0.72, focus: "50% 45%", height: 0.42, nudge: -0.06, space: 0.11,
+    place: "Seoul, 2026", month: "Oct", tags: ["xrickie", "ricohgriii"] },
+
+  { image: "assets/art/seoul-mirrors.jpg", ratio: 0.6667, crop: 0.72, focus: "55% 50%", height: 0.46, nudge: 0.05, space: 0.11,
+    place: "Seoul, 2026", month: "Oct", tags: ["xrickie", "ricohgriii"] },
+
   { image: "assets/art/pangkor-laut-2.jpg", ratio: 1.5, crop: 1.35, focus: "50% 55%", height: 0.30, nudge: 0.07, space: 0.12,
     more: [{ image: "assets/art/pangkor-laut-3.jpg", ratio: 1.5 }, { image: "assets/art/pangkor-laut-1.jpg", ratio: 0.6667 }],
     place: "Pangkor Laut, 2026", month: "Aug", tags: ["xrickie", "ricohgriii"] },

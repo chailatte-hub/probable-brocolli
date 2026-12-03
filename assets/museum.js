@@ -55,7 +55,7 @@ window.Museum = function (opts) {
     const a = pieces[k - 1], b = pieces[k], before = pieces[k - 2], after = pieces[k + 1];
     const aSingle = !a.stack && !b.stack && !(after && after.stack);
     if (!aSingle || a._inPair) continue;
-    if (yearOf(a) !== yearOf(b) || kind(a) === 'tall' || kind(b) === 'tall') continue;
+    if (yearOf(a) !== yearOf(b) || (a.place || '') !== (b.place || '') || kind(a) === 'tall' || kind(b) === 'tall') continue;
     if (rnd() > 0.6) continue;
     const hOf = p => kind(p) === 'wide' ? 0.21 : 0.27, h = [hOf(a) + 0.01, hOf(b)];
     a.height = h[0]; b.height = h[1]; b.stack = true; b.shift = between(0.02, 0.04) * (rnd() < 0.5 ? -1 : 1);
