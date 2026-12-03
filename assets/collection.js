@@ -98,6 +98,9 @@ window.COLLECTION = [
   { video: "assets/art/seoul-photobooth.mp4", poster: "assets/art/seoul-photobooth-poster.jpg", ratio: 0.6667, crop: 0.6667, focus: "50% 50%", height: 0.42, nudge: -0.05, space: 0.11,
     place: "Seoul, 2025", month: "Nov", tags: ["photobooth"] },
 
+  { video: "assets/art/nov-2025-street.mp4", poster: "assets/art/nov-2025-street-poster.jpg", ratio: 1.3333, crop: 1.3333, focus: "50% 50%", height: 0.28, nudge: -0.05, space: 0.11,
+    place: "2025", month: "Nov" },
+
   { image: "assets/art/secret-santa-1.jpg", ratio: 1.5, crop: 1.35, focus: "50% 50%", height: 0.30, nudge: -0.09, space: 0.12,
     more: [{ image: "assets/art/secret-santa-2.jpg", ratio: 1.5 }],
     place: "2025", month: "Nov", note: "Annual Secret Santa. Always a good time", tags: ["ricohgriii", "xrickie"] },
@@ -127,6 +130,9 @@ window.COLLECTION = [
 
   { video: "assets/art/acting-my-age.mp4", poster: "assets/art/acting-my-age-poster.jpg", ratio: 0.5625, crop: 0.7, focus: "50% 50%", height: 0.44, nudge: 0.06, space: 0.11,
     place: "Qingdao, 2025", month: "Mar", note: "Acting my age" },
+
+  { video: "assets/art/jan-2025-dogs.mp4", poster: "assets/art/jan-2025-dogs-poster.jpg", ratio: 1.3333, crop: 1.3333, focus: "50% 50%", height: 0.28, nudge: 0.06, space: 0.11,
+    place: "2025", month: "Jan" },
 
   { image: "assets/art/tokyo-selfie.jpg", ratio: 0.75, crop: 0.8, focus: "55% 55%", height: 0.40, nudge: -0.06, space: 0.11,
     place: "Tokyo, 2025", month: "Jan" },
@@ -170,6 +176,10 @@ window.COLLECTION = [
   { image: "assets/art/borough-market-1.jpg", ratio: 1.5, crop: 1.3, focus: "50% 45%", height: 0.28, nudge: 0.08, space: 0.11,
     more: [{ image: "assets/art/borough-market-2.jpg", ratio: 1.5 }, { image: "assets/art/borough-market-3.jpg", ratio: 1.5 }, { image: "assets/art/borough-market-4.jpg", ratio: 1.5 }],
     place: "London, 2023", month: "Dec", note: "borough market baes", tags: ["xrickie", "ricohgriii"] },
+
+  { video: "assets/art/nov-2023-1.mp4", poster: "assets/art/nov-2023-1-poster.jpg", ratio: 1.3333, crop: 1.3333, focus: "50% 50%", height: 0.28, nudge: -0.06, space: 0.11,
+    more: [{ video: "assets/art/nov-2023-2.mp4", ratio: 1.3333 }, { video: "assets/art/nov-2023-3.mp4", ratio: 1.3333 }, { video: "assets/art/nov-2023-4.mp4", ratio: 1.3333 }],
+    place: "2023", month: "Nov" },
 
   { image: "assets/art/jeju-1.jpg", ratio: 1.5, crop: 1.4, focus: "50% 50%", height: 0.28, nudge: 0.07, space: 0.11,
     more: [{ image: "assets/art/jeju-2.jpg", ratio: 0.6667 }],
