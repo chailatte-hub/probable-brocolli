@@ -132,7 +132,7 @@ window.COLLECTION = [
     place: "Qingdao, 2025", month: "Mar", note: "Acting my age" },
 
   { video: "assets/art/jan-2025-dogs.mp4", poster: "assets/art/jan-2025-dogs-poster.jpg", ratio: 1.3333, crop: 1.3333, focus: "50% 50%", height: 0.28, nudge: 0.06, space: 0.11,
-    place: "2025", month: "Jan" },
+    place: "2025", month: "Jan", note: "CNY" },
 
   { image: "assets/art/tokyo-selfie.jpg", ratio: 0.75, crop: 0.8, focus: "55% 55%", height: 0.40, nudge: -0.06, space: 0.11,
     place: "Tokyo, 2025", month: "Jan" },
@@ -147,7 +147,7 @@ window.COLLECTION = [
     place: "Izu, 2024", month: "Dec", note: "izu sunrise", tags: ["xrickie", "ricohgriii"] },
 
   { video: "assets/art/nov-2024-table.mp4", poster: "assets/art/nov-2024-table-poster.jpg", ratio: 1.3333, crop: 1.3333, focus: "50% 50%", height: 0.28, nudge: -0.05, space: 0.11,
-    place: "2024", month: "Nov" },
+    place: "2024", month: "Nov", note: "valkif weds" },
 
   { image: "assets/art/self-portrait-30-1.jpg", ratio: 0.6667, crop: 0.75, focus: "50% 30%", height: 0.46, nudge: 0.05, space: 0.11,
     place: "Seoul, 2024", month: "Jul", note: "30 self portrait", tags: ["studio"] },
@@ -182,7 +182,7 @@ window.COLLECTION = [
 
   { video: "assets/art/nov-2023-1.mp4", poster: "assets/art/nov-2023-1-poster.jpg", ratio: 1.3333, crop: 1.3333, focus: "50% 50%", height: 0.28, nudge: -0.06, space: 0.11,
     more: [{ video: "assets/art/nov-2023-2.mp4", ratio: 1.3333 }, { video: "assets/art/nov-2023-3.mp4", ratio: 1.3333 }, { video: "assets/art/nov-2023-4.mp4", ratio: 1.3333 }],
-    place: "2023", month: "Nov" },
+    place: "2023", month: "Nov", note: "klarziq weds" },
 
   { image: "assets/art/jeju-1.jpg", ratio: 1.5, crop: 1.4, focus: "50% 50%", height: 0.28, nudge: 0.07, space: 0.11,
     more: [{ image: "assets/art/jeju-2.jpg", ratio: 0.6667 }],
