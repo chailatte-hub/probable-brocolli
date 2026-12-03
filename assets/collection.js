@@ -146,6 +146,9 @@ window.COLLECTION = [
     more: [{ image: "assets/art/izu-sunrise-2.jpg", ratio: 1.5 }],
     place: "Izu, 2024", month: "Dec", note: "izu sunrise", tags: ["xrickie", "ricohgriii"] },
 
+  { video: "assets/art/nov-2024-table.mp4", poster: "assets/art/nov-2024-table-poster.jpg", ratio: 1.3333, crop: 1.3333, focus: "50% 50%", height: 0.28, nudge: -0.05, space: 0.11,
+    place: "2024", month: "Nov" },
+
   { image: "assets/art/self-portrait-30-1.jpg", ratio: 0.6667, crop: 0.75, focus: "50% 30%", height: 0.46, nudge: 0.05, space: 0.11,
     place: "Seoul, 2024", month: "Jul", note: "30 self portrait", tags: ["studio"] },
 
