@@ -19,9 +19,7 @@
    ───────────────────────────────────────────────────────────── */
 window.COLLECTION = [
   { image: "assets/art/seoul-desk.jpg", ratio: 1.5, crop: 1.4, focus: "50% 55%", height: 0.28, nudge: 0.07, space: 0.11,
-    place: "Seoul, 2026", month: "Oct", tags: ["xrickie", "ricohgriii"] },
-
-  { image: "assets/art/seoul-sign.jpg", ratio: 1.5, crop: 1.4, focus: "60% 45%", height: 0.27, nudge: -0.06, space: 0.11,
+    more: [{ image: "assets/art/seoul-sign.jpg", ratio: 1.5 }],
     place: "Seoul, 2026", month: "Oct", tags: ["xrickie", "ricohgriii"] },
 
   { image: "assets/art/seoul-dogs.jpg", ratio: 0.6667, crop: 0.75, focus: "55% 70%", height: 0.44, nudge: 0.06, space: 0.11,
