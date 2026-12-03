@@ -26,9 +26,6 @@ window.COLLECTION = [
     more: [{ image: "assets/art/seoul-trees.jpg", ratio: 0.6667 }],
     place: "Seoul, 2026", month: "Oct", tags: ["xrickie", "ricohgriii"] },
 
-  { video: "assets/art/seoul-photoism.mp4", poster: "assets/art/seoul-photoism-poster.jpg", ratio: 0.337, crop: 0.337, focus: "50% 50%", height: 0.56, nudge: -0.04, space: 0.11,
-    place: "Seoul, 2026", month: "Oct", tags: ["photobooth"] },
-
   { image: "assets/art/seoul-feet.jpg", ratio: 1.5, crop: 1.4, focus: "55% 50%", height: 0.26, nudge: -0.05, space: 0.11,
     place: "Seoul, 2026", month: "Oct", tags: ["xrickie", "ricohgriii"] },
 
