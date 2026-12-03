@@ -25,6 +25,9 @@ window.COLLECTION = [
   { image: "assets/art/seoul-dogs.jpg", ratio: 0.6667, crop: 0.75, focus: "55% 70%", height: 0.44, nudge: 0.06, space: 0.11,
     place: "Seoul, 2026", month: "Oct", tags: ["xrickie", "ricohgriii"] },
 
+  { video: "assets/art/seoul-photoism.mp4", poster: "assets/art/seoul-photoism-poster.jpg", ratio: 0.337, crop: 0.337, focus: "50% 50%", height: 0.56, nudge: -0.04, space: 0.11,
+    place: "Seoul, 2026", month: "Oct", tags: ["photobooth"] },
+
   { image: "assets/art/seoul-feet.jpg", ratio: 1.5, crop: 1.4, focus: "55% 50%", height: 0.26, nudge: -0.05, space: 0.11,
     place: "Seoul, 2026", month: "Oct", tags: ["xrickie", "ricohgriii"] },
 
@@ -37,6 +40,12 @@ window.COLLECTION = [
 
   { image: "assets/art/seoul-mirrors.jpg", ratio: 0.6667, crop: 0.72, focus: "55% 50%", height: 0.46, nudge: 0.05, space: 0.11,
     place: "Seoul, 2026", month: "Oct", tags: ["xrickie", "ricohgriii"] },
+
+  { image: "assets/art/seoul-cmbg-strip.jpg", ratio: 0.3333, crop: 0.3333, focus: "50% 50%", height: 0.58, nudge: 0.03, space: 0.08,
+    place: "Seoul, 2026", month: "Oct", tags: ["photobooth"] },
+
+  { video: "assets/art/seoul-cmbg.mp4", poster: "assets/art/seoul-cmbg-poster.jpg", ratio: 1.3333, crop: 1.3333, focus: "50% 50%", height: 0.26, nudge: -0.06, space: 0.11,
+    place: "Seoul, 2026", month: "Oct", tags: ["photobooth"] },
 
   { image: "assets/art/taipei-mirror.jpg", ratio: 1.5, crop: 1.3, focus: "54% 50%", height: 0.23, nudge: -0.02, space: 0.11,
     place: "Taipei, 2026", month: "Oct", tags: ["xrickie", "ricohgriii"] },
