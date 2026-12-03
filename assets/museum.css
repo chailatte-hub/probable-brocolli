@@ -178,3 +178,14 @@ dialog :focus-visible { outline-color: #F2F2F2; }
 .music-card iframe { display: block; width: 100%; height: 100%; border: 0; }
 @media (max-width: 600px) { .music { font-size: 11px; } .music-card { width: 120px; height: 68px; } }
 @media (prefers-reduced-motion: reduce) { .music.on .note { animation: none; } }
+
+/* "scroll →" hint under the name */
+.hint {
+  position: absolute; margin: 0; left: calc(var(--H) * .08); top: calc(46% + max(14px, calc(var(--H) * .02)));
+  font-size: max(10px, calc(var(--H) * .012)); letter-spacing: .08em; color: var(--soft);
+  transition: opacity .5s ease;
+}
+.hint span { display: inline-block; animation: nudge 1.6s ease-in-out infinite; }
+.hint.gone { opacity: 0; }
+@keyframes nudge { 0%, 100% { transform: translateX(0); } 50% { transform: translateX(5px); } }
+@media (prefers-reduced-motion: reduce) { .hint span { animation: none; } }

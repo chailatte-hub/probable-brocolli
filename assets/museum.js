@@ -92,7 +92,7 @@ window.Museum = function (opts) {
   set.className = 'set';
   set.style.paddingLeft = `calc(var(--H) * ${o.lead})`;
   set.style.paddingRight = `calc(var(--H) * ${Math.max(0, o.tail - o.gap)})`;
-  set.innerHTML = `<p class="name" aria-label="Museum of Chai">Museum of <b>Chai</b></p>`;
+  set.innerHTML = `<p class="name" aria-label="Museum of Chai">Museum of <b>Chai</b></p><p class="hint" aria-hidden="true">scroll <span>→</span></p>`;
 
   const columns = [];
   pieces.forEach(p => {
@@ -132,6 +132,16 @@ window.Museum = function (opts) {
   });
   set.appendChild(frag);
   track.appendChild(set);
+
+  /* A hint that the wall carries on to the right: a small "scroll →" under the name,
+     and on touch screens one gentle peek of the wall. Both go once the visitor moves. */
+  const hint = set.querySelector('.hint');
+  const gone = () => { hint.classList.add('gone'); room.removeEventListener('scroll', onFirst); };
+  const onFirst = () => { if (room.scrollLeft > 30) gone(); };
+  room.addEventListener('scroll', onFirst, { passive: true });
+  if (matchMedia('(hover: none)').matches && !reduce) {
+    setTimeout(() => { if (room.scrollLeft < 5) { room.scrollTo({ left: 70, behavior: 'smooth' }); setTimeout(() => room.scrollTo({ left: 0, behavior: 'smooth' }), 650); } }, 1400);
+  }
 
   /* Vertical wheel and arrow keys walk sideways */
   const dlg = document.getElementById('closeup');
