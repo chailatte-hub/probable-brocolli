@@ -2,7 +2,7 @@
    Nothing loads until the visitor presses play. While playing, the official player sits
    as a tiny card in the corner (YouTube requires it to stay visible). */
 (() => {
-  const SONG = { title: 'Please', artist: 'Lee Sora', youtube: '' };   // ← YouTube video id
+  const SONG = { title: 'Please', artist: 'Lee Sora', youtube: 'vrEjAjj_lzA' };   // ← YouTube video id
   if (!SONG.youtube) return;
   const nav = document.querySelector('.tools');
   if (!nav) return;
