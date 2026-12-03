@@ -30,8 +30,8 @@ window.COLLECTION = [
   { image: "assets/art/seoul-feet.jpg", ratio: 1.5, crop: 1.4, focus: "55% 50%", height: 0.26, nudge: -0.05, space: 0.11,
     place: "Seoul, 2026", month: "Oct", tags: ["xrickie", "ricohgriii"] },
 
-  { image: "assets/art/seoul-trees.jpg", ratio: 0.6667, crop: 0.75, focus: "50% 50%", height: 0.44, nudge: 0.05, space: 0.11,
-    more: [{ image: "assets/art/seoul-sunlit.jpg", ratio: 0.6667 }],
+  { image: "assets/art/seoul-sunlit.jpg", ratio: 0.6667, crop: 0.75, focus: "50% 50%", height: 0.44, nudge: 0.05, space: 0.11,
+    more: [{ image: "assets/art/seoul-trees.jpg", ratio: 0.6667 }],
     place: "Seoul, 2026", month: "Oct", tags: ["xrickie", "ricohgriii"] },
 
   { image: "assets/art/seoul-postcards.jpg", ratio: 0.6667, crop: 0.72, focus: "50% 45%", height: 0.42, nudge: -0.06, space: 0.11,
