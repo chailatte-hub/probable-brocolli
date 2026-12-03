@@ -22,7 +22,8 @@ window.COLLECTION = [
     more: [{ image: "assets/art/seoul-sign.jpg", ratio: 1.5 }],
     place: "Seoul, 2026", month: "Oct", tags: ["xrickie", "ricohgriii"] },
 
-  { image: "assets/art/seoul-dogs.jpg", ratio: 0.6667, crop: 0.75, focus: "55% 70%", height: 0.44, nudge: 0.06, space: 0.11,
+  { image: "assets/art/seoul-sunlit.jpg", ratio: 0.6667, crop: 0.75, focus: "50% 50%", height: 0.44, nudge: 0.05, space: 0.11,
+    more: [{ image: "assets/art/seoul-trees.jpg", ratio: 0.6667 }],
     place: "Seoul, 2026", month: "Oct", tags: ["xrickie", "ricohgriii"] },
 
   { video: "assets/art/seoul-photoism.mp4", poster: "assets/art/seoul-photoism-poster.jpg", ratio: 0.337, crop: 0.337, focus: "50% 50%", height: 0.56, nudge: -0.04, space: 0.11,
@@ -31,8 +32,7 @@ window.COLLECTION = [
   { image: "assets/art/seoul-feet.jpg", ratio: 1.5, crop: 1.4, focus: "55% 50%", height: 0.26, nudge: -0.05, space: 0.11,
     place: "Seoul, 2026", month: "Oct", tags: ["xrickie", "ricohgriii"] },
 
-  { image: "assets/art/seoul-sunlit.jpg", ratio: 0.6667, crop: 0.75, focus: "50% 50%", height: 0.44, nudge: 0.05, space: 0.11,
-    more: [{ image: "assets/art/seoul-trees.jpg", ratio: 0.6667 }],
+  { image: "assets/art/seoul-dogs.jpg", ratio: 0.6667, crop: 0.75, focus: "55% 70%", height: 0.44, nudge: 0.06, space: 0.11,
     place: "Seoul, 2026", month: "Oct", tags: ["xrickie", "ricohgriii"] },
 
   { image: "assets/art/seoul-postcards.jpg", ratio: 0.6667, crop: 0.72, focus: "50% 45%", height: 0.42, nudge: -0.06, space: 0.11,
